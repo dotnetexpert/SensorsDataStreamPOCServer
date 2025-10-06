@@ -1,0 +1,16 @@
+### Test Sensor API
+POST https://localhost:7000/api/sensor
+Content-Type: application/json
+
+{
+  "sensorId": "test-sensor-001",
+  "sensorType": "temperature",
+  "timestamp": "2024-01-01T10:00:00Z",
+  "value": 25.5
+}
+
+### Get Stats
+GET https://localhost:7000/api/sensor/stats
+
+### Get All Readings
+GET https://localhost:7000/api/sensor

@@ -1,0 +1,6 @@
+@SensorsDataPOC_BE_HostAddress = http://localhost:5299
+
+GET {{SensorsDataPOC_BE_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
